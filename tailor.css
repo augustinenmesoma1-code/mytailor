@@ -1,0 +1,125 @@
+body {
+        font-family:'Segoe UI',sans-serif;
+        background-color:#EDEDED;
+        padding:0;
+        margin:0;
+      }
+      
+      .hero {
+        position:relative;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        overflow:hidden;
+      }
+      
+      .slider {
+        position:absolute;
+        width:100%;
+        height:100%;
+        display:flex;
+        animation:slide 15s infinite linear;
+        z-index:-2;
+      }
+      
+      .slider img {
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        flex-shrink:0;
+      }
+      
+      @keyframes slide {
+        0% { transform:translateX(0); }
+        20% { transform:translateX(0); }
+        25% { transform:translateX(-100%); }
+        45% { transform:translateX(-100%); }
+        50% { transform:translateX(-200%); }
+        70% { transform:translateX(-200%); }
+        75% { transform:translateX(-300%); }
+        95% { transform:translateX(-300%); }
+        100% { transform:translateX(0); }
+      }
+      
+      .hero::before {
+        content:"";
+        position:absolute;
+        height:100%;
+        width:100%;
+        top:0;
+        background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4));
+        z-index:-1;
+      }
+      
+      .hero h1 {
+        max-width:800px;
+        font-size:4rem;
+        color:white;
+        font-weight:700;
+        margin-bottom:0;
+        text-align:center;
+        z-index:1;
+      }
+      
+      .store-name {
+        color:#D92525;
+        font-size:4.2rem;
+        display:inline-block;
+      }
+      
+      .hero p {
+        color:white;
+        font-size:1.4rem;
+        font-weight:400;
+        z-index:1;
+        text-align:center;
+        max-width:600px;
+        margin:20px 0;
+      }
+      .btn {
+        padding:15px 35px;
+        border:none;
+        border-radius:25px;
+        background-color:#D92525;
+        color:white;
+        cursor:pointer;
+        transition: all ease 0.15s;
+        font-size:1rem;
+        font-weight:500;
+        z-index:1;
+        margin-top:20px;
+      }
+      .btn:hover {
+      background-color:white;
+      color:#D92525;
+      }
+      header {
+        background-color:black;
+        padding:1rem 4rem;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        border-bottom:1px solid #262626;
+      }
+      header h2 {
+        color:white;
+        font-size:1.3rem;
+      }
+      header .fadez {
+        color:#D92525;
+      }
+      nav ul {
+        display:flex;
+        align-items:flex-end;
+        gap:3rem;
+        list-style:none;
+      }
+      nav a {
+        color:white;
+        text-decoration:none;    
+      }
+      nav a:hover{
+        color:#D92525;
+      }

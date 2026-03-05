@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(20, 20, 20);
+    padding: 2rem;
+    color: white;
+}
+.header-text {
+    color: brown;
+}
+nav ul {
+    display: flex;
+    gap: 3rem;
+    font-size: 1.5rem;
+}
+nav li {
+    list-style: none;
+}
+nav a {
+    text-decoration: none;
+}
+ nav a:hover {
+    color: blue;
+}
+
+.button {
+    background-color: rgb(245, 37, 37);
+    border-radius: 30px;
+    color: white;
+    border: none;
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+
+.herodev {
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+ 
+}
+.hero {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    animation:slide 20s infinite linear;
+    display: flex;
+    z-index:-2;
+   
+}
+.hero2 {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    flex-shrink:0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+@keyframes slide {
+    0% {transform: translateX(0);}
+    10% {transform: translateX(0);}
+
+    15% {transform: translateX(-100%);}
+    30% {transform: translateX(-100%);}
+
+    35% {transform: translateX(-200%);}
+    55% {transform: translateX(-200%);}
+
+    60% {transform: translateX(-300%);}
+    75% {transform: translateX(-300%);}
+
+    80% {transform: translateX(-400%);}
+    95% {transform: translateX(-400%);}
+
+    100% {transform: translateX(0);}
+
+}
+
+.welcome {
+    position: relative;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.welcome h1 {
+    color: white;
+}
+
+.welcome span {
+    color: brown;
+}
+
+.welcome p {
+    color: rgb(252, 249, 249);
+    font-size: 1.5rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+.button2 {
+    padding: 1rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(245, 37, 37);
+    color: white;
+    margin-top: 2rem;
+    
+}
+
+.About-section {
+    display: flex;
+    align-items: center;
+    
+}
+
+.about-image {
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 3rem;
+    
+
+}
+
+.about-image img {
+    width: 80%;
+    border-radius: 5px;
+}
+
+.aboutdev {
+    font-size: 1.5rem;
+
+    
+}
+.aboutdev span {
+    color: brown;
+    
+}
+.aboutdev p {
+    font-size: 1.3rem;
+    margin-top: 1rem;
+    line-height: 2rem;
+    color:#555;
+}
